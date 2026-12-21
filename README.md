@@ -31,7 +31,7 @@ This project analyzes the UCI Online Retail II dataset using Microsoft Power BI.
 
 ## Dashboard Preview
 
-![Online Retail Dashboard](Screenshots/PowerBI dashboard.png)
+[Online Retail Dashboard](Screenshots/PowerBI dashboard.png)
 
 ## Dataset
 **Source:** UCI Machine Learning Repository – Online Retail II
